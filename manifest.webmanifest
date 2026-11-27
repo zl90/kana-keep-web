@@ -1,0 +1,12 @@
+{
+  "name": "Kana Keep",
+  "short_name": "Kana Keep",
+  "description": "Learn and drill hiragana and katakana",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#14111d",
+  "theme_color": "#14111d",
+  "icons": [{ "src": "icon-192.png", "sizes": "192x192", "type": "image/png" }]
+}
